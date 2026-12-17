@@ -15,3 +15,7 @@ install:
   remove: []
 command:
   linux: .venv/bin/subjectdesk
+
+dependencies:
+  - python
+  - uv
